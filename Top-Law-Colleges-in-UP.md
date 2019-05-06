@@ -1,0 +1,2 @@
+Invertis University is a leading Private University in India offering a wide range of courses in Engineering & Technology, Computer Science, Management Courses, Pharmacy, Law, Architecture, Journalism and Mass Communication, Humanities and Applied Science.
+www.invertisuniversity.ac.in/
